@@ -4,7 +4,7 @@
 **Date:** August 24, 2026  
 
 # Project Overview
-This project is a simple adaptive recommendation system inspired by short-form video platforms such as TikTok.
+This project is a simple adaptive recommendation system inspired by short-form video platforms such as TikTok in `PYTHON`.
 
 The system observes how a user interacts with videos and adjusts the recommendation score of each content category. The goal is to provide a personalized but varied feed
 
