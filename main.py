@@ -42,7 +42,6 @@ def pause(seconds=1):
 
 # PROCESS USER BEHAVIOR
 def process_video(video, watch_percent, liked):
-
     category = video["category"]
 
     score_change = 0
@@ -449,7 +448,7 @@ def show_final_result():
 def main():
     print()
     print_border()
-    print("ADAPTIVE TIKTOK-STYLE RECOMMENDATION SYSTEM")
+    print("Adaptive Video Recommendation System")
     print_border()
 
     print("\nChoose how you want to run the system:")
