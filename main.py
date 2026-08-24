@@ -17,6 +17,7 @@ videos = [
 
 
 # INITIAL RECOMMENDATION SCORES
+# Every category starts equally
 scores = {
     "Meme": 10,
     "Gaming": 10,
